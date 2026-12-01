@@ -7,6 +7,7 @@ import qs.Widgets
 import qs.Modules.Plugins
 import qs.Modules.Settings.Widgets
 import qs.Services
+import qs.DCommon.Widgets
 
 PluginSettings {
     id: root
@@ -131,7 +132,7 @@ PluginSettings {
             Row {
                 spacing: Theme.spacingXS
                 leftPadding: Theme.spacingM
-                DankIcon {
+                DIcon {
                     name: "tune"
                     size: 16
                     color: Theme.primary
@@ -177,7 +178,7 @@ PluginSettings {
                             Layout.alignment: Qt.AlignVCenter
                             Behavior on color { ColorAnimation { duration: 150 } }
 
-                            DankIcon {
+                            DIcon {
                                 name: "public"
                                 size: 18
                                 color: showIpSwitch.checked ? Theme.primary : Theme.surfaceVariantText
@@ -194,7 +195,7 @@ PluginSettings {
                             StyledText { text: "Display public IP address and geolocation card in the widget (via ipinfo.io)"; font.pixelSize: Theme.fontSizeSmall; color: Theme.surfaceVariantText; Layout.fillWidth: true; elide: Text.ElideRight }
                         }
 
-                        DankToggle {
+                        DToggle {
                             id: showIpSwitch
                             Layout.alignment: Qt.AlignVCenter
                             Component.onCompleted: {
@@ -235,7 +236,7 @@ PluginSettings {
                             Layout.alignment: Qt.AlignVCenter
                             Behavior on color { ColorAnimation { duration: 150 } }
 
-                            DankIcon {
+                            DIcon {
                                 name: "auto_awesome_motion"
                                 size: 18
                                 color: showCheckAnim.checked ? Theme.primary : Theme.surfaceVariantText
@@ -262,7 +263,7 @@ PluginSettings {
                             }
                         }
 
-                        DankToggle {
+                        DToggle {
                             id: showCheckAnim
                             Layout.alignment: Qt.AlignVCenter
                             Component.onCompleted: {
@@ -286,7 +287,7 @@ PluginSettings {
             Row {
                 spacing: Theme.spacingXS
                 leftPadding: Theme.spacingM
-                DankIcon {
+                DIcon {
                     name: "visibility"
                     size: 16
                     color: Theme.primary
@@ -378,7 +379,7 @@ PluginSettings {
                                         height: 18
                                         Layout.alignment: Qt.AlignVCenter
 
-                                        DankIcon {
+                                        DIcon {
                                             name: providerPill.iconSource
                                             size: 18
                                             color: providerPill.isHidden ? Theme.surfaceVariantText : Theme.primary
@@ -414,7 +415,7 @@ PluginSettings {
                                         color: isHidden ? Qt.rgba(Theme.surfaceText.r, Theme.surfaceText.g, Theme.surfaceText.b, 0.05) : Qt.rgba(Theme.primary.r, Theme.primary.g, Theme.primary.b, 0.2)
                                         Behavior on color { ColorAnimation { duration: 150 } }
 
-                                        DankIcon { 
+                                        DIcon { 
                                             name: isHidden ? "visibility_off" : "visibility"
                                             size: 15
                                             color: isHidden ? Theme.surfaceVariantText : Theme.primary
@@ -440,7 +441,7 @@ PluginSettings {
                                     onPressed: (m) => ripVisibility.trigger(m.x, m.y)
                                 }
                                 
-                                DankRipple { id: ripVisibility; anchors.fill: parent; cornerRadius: root.innerR; rippleColor: Theme.primary }
+                                DRipple { id: ripVisibility; anchors.fill: parent; cornerRadius: root.innerR; rippleColor: Theme.primary }
                             }
                         }
                     }
@@ -456,7 +457,7 @@ PluginSettings {
             Row {
                 spacing: Theme.spacingXS
                 leftPadding: Theme.spacingM
-                DankIcon {
+                DIcon {
                     name: "dns"
                     size: 16
                     color: Theme.primary
@@ -526,13 +527,13 @@ PluginSettings {
                             RowLayout {
                                 width: parent.width
                                 spacing: Theme.spacingS
-                                DankTextField {
+                                DTextField {
                                     id: newName
                                     Layout.fillWidth: true
                                     placeholderText: "Preset Name (e.g. AdGuard Home)"
                                     onAccepted: formCol.handleAddPreset()
                                 }
-                                DankTextField {
+                                DTextField {
                                     id: newIcon
                                     width: 110
                                     placeholderText: "Icon (dns)"
@@ -543,7 +544,7 @@ PluginSettings {
                             RowLayout {
                                 width: parent.width
                                 spacing: Theme.spacingS
-                                DankTextField {
+                                DTextField {
                                     id: newIp
                                     Layout.fillWidth: true
                                     placeholderText: "IP Addresses (e.g. 1.1.1.1, 1.0.0.1)"
@@ -561,7 +562,7 @@ PluginSettings {
                                     Behavior on scale { NumberAnimation { duration: 150; easing.type: Easing.OutCubic } }
                                     Behavior on color { ColorAnimation { duration: 150 } }
 
-                                    DankIcon {
+                                    DIcon {
                                         name: "add"
                                         size: 20
                                         color: addBtn.canAdd ? Theme.surface : Theme.surfaceVariantText
@@ -577,7 +578,7 @@ PluginSettings {
                                         onClicked: formCol.handleAddPreset()
                                         onPressed: (m) => addRip.trigger(m.x, m.y)
                                     }
-                                    DankRipple { id: addRip; anchors.fill: parent; cornerRadius: 8; rippleColor: Theme.surface }
+                                    DRipple { id: addRip; anchors.fill: parent; cornerRadius: 8; rippleColor: Theme.surface }
                                 }
                             }
                         }
@@ -620,7 +621,7 @@ PluginSettings {
                                         color: Qt.rgba(Theme.primary.r, Theme.primary.g, Theme.primary.b, 0.15)
                                         Layout.alignment: Qt.AlignVCenter
 
-                                        DankIcon {
+                                        DIcon {
                                             name: (modelData && modelData.icon) ? modelData.icon : "dns"
                                             size: 18
                                             color: Theme.primary
@@ -649,7 +650,7 @@ PluginSettings {
                                             Behavior on scale { NumberAnimation { duration: 120; easing.type: Easing.OutBack } }
                                             Behavior on color { ColorAnimation { duration: 150 } }
 
-                                            DankIcon {
+                                            DIcon {
                                                 name: "delete"
                                                 size: 16
                                                 color: delMa.containsMouse ? Theme.error : Theme.surfaceVariantText
@@ -665,7 +666,7 @@ PluginSettings {
                                                 onClicked: root.deleteCustomProvider(index)
                                                 onPressed: (m) => ripDelete.trigger(m.x, m.y)
                                             }
-                                            DankRipple { id: ripDelete; anchors.fill: parent; cornerRadius: 15; rippleColor: Theme.error }
+                                            DRipple { id: ripDelete; anchors.fill: parent; cornerRadius: 15; rippleColor: Theme.error }
                                         }
                                     }
                                 }
@@ -737,7 +738,7 @@ PluginSettings {
                         anchors.verticalCenter: parent.verticalCenter
                         spacing: Theme.spacingXS
 
-                        DankIcon {
+                        DIcon {
                             name: "extension"
                             size: 16
                             color: Theme.primary
@@ -753,7 +754,7 @@ PluginSettings {
                         }
                     }
 
-                    DankIcon {
+                    DIcon {
                         anchors.right: parent.right
                         anchors.rightMargin: Theme.spacingM
                         anchors.verticalCenter: parent.verticalCenter

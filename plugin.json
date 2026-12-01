@@ -4,6 +4,7 @@
     "description": "Switch system DNS providers and monitor network status.",
     "category": "utilities",
     "version": "1.1.3",
+    "requires_dms": ">=2.0.0",
     "author": "JDKamalakar",
     "icon": "dns",
     "type": "widget",
