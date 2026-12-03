@@ -424,7 +424,7 @@ PluginComponent {
                         }
                     }
                     
-                    Component { id: standardPillIconH; DankIcon { name: root.currentIcon; size: Theme.iconSize - 4; color: Theme.widgetIconColor || Theme.primary; anchors.centerIn: parent } }
+                    Component { id: standardPillIconH; DIcon { name: root.currentIcon; size: Theme.iconSize - 4; color: Theme.widgetIconColor || Theme.primary; anchors.centerIn: parent } }
                     Component { 
                         id: customPillIconH
                         Item {
@@ -490,7 +490,7 @@ PluginComponent {
                     }
                 }
 
-                Component { id: standardPillIconV; DankIcon { name: root.currentIcon; size: 18; color: Theme.widgetIconColor || Theme.primary; anchors.centerIn: parent } }
+                Component { id: standardPillIconV; DIcon { name: root.currentIcon; size: 18; color: Theme.widgetIconColor || Theme.primary; anchors.centerIn: parent } }
                 Component { 
                     id: customPillIconV
                     Item {
@@ -659,7 +659,7 @@ PluginComponent {
                                 running: root.loading
                             }
 
-                            DankIcon {
+                            DIcon {
                                 id: refreshIcon
                                 name: "refresh"
                                 size: 20
@@ -677,7 +677,7 @@ PluginComponent {
                                 }
                             }
 
-                            DankRipple {
+                            DRipple {
                                 id: refreshRipple
                                 rippleColor: Theme.surfaceText
                                 cornerRadius: Theme.cornerRadius
@@ -688,7 +688,7 @@ PluginComponent {
 
                     Component {
                         id: standardHeaderIcon
-                        DankIcon { name: root.currentIcon; size: 24; color: Theme.primary; anchors.centerIn: parent }
+                        DIcon { name: root.currentIcon; size: 24; color: Theme.primary; anchors.centerIn: parent }
                     }
                     Component {
                         id: customHeaderIcon
@@ -722,7 +722,7 @@ PluginComponent {
                     
                     RowLayout {
                         anchors.fill: parent; anchors.margins: Theme.spacingM
-                        DankIcon { name: "settings_ethernet"; size: 16; color: Theme.surfaceText; opacity: 0.7 }
+                        DIcon { name: "settings_ethernet"; size: 16; color: Theme.surfaceText; opacity: 0.7 }
                         Item {
                             Layout.fillWidth: true; height: 18
                             StyledText { 
@@ -854,7 +854,7 @@ PluginComponent {
                         RowLayout {
                             anchors.left: parent.left; anchors.right: parent.right; anchors.leftMargin: 4; anchors.rightMargin: 4
                             spacing: Theme.spacingXS; width: parent.width
-                            DankIcon { name: "bolt"; size: 14; color: Theme.surfaceText }
+                            DIcon { name: "bolt"; size: 14; color: Theme.surfaceText }
                             StyledText { text: "Quick Presets"; font.pixelSize: Theme.fontSizeSmall; font.weight: Font.Bold; color: Theme.surfaceText; Layout.fillWidth: true }
                         }
 
@@ -936,7 +936,7 @@ PluginComponent {
                                          }
                                      }
 
-                                     DankRipple { id: pRip; anchors.fill: parent; cornerRadius: presetBg.tlrAnim; rippleColor: Theme.primary }
+                                     DRipple { id: pRip; anchors.fill: parent; cornerRadius: presetBg.tlrAnim; rippleColor: Theme.primary }
 
                                      RowLayout {
                                          anchors.fill: parent; anchors.leftMargin: 12; anchors.rightMargin: 12; spacing: Theme.spacingS
@@ -980,7 +980,7 @@ PluginComponent {
                                                  
                                                  Component {
                                                      id: standardIconComp
-                                                     DankIcon { 
+                                                     DIcon { 
                                                          name: modelData.icon; size: 18
                                                          color: isActive ? Theme.primary : (hovered ? Theme.primary : Theme.surfaceVariantText)
                                                          anchors.centerIn: parent
@@ -1019,7 +1019,7 @@ PluginComponent {
                                              Layout.fillWidth: true 
                                              Behavior on color { ColorAnimation { duration: 150 } }
                                          }
-                                         DankIcon { 
+                                         DIcon { 
                                              name: "check_circle"; size: 16; color: Theme.primary
                                              scale: isActive ? 1.0 : 0.0
                                              opacity: isActive ? 1.0 : 0.0
@@ -1049,13 +1049,13 @@ PluginComponent {
                         
                         RowLayout {
                             width: parent.width; spacing: Theme.spacingXS
-                            DankIcon { name: "edit"; size: 14; color: Theme.surfaceText }
+                            DIcon { name: "edit"; size: 14; color: Theme.surfaceText }
                             StyledText { text: "Custom Config"; font.pixelSize: Theme.fontSizeSmall; font.weight: Font.Bold; color: Theme.surfaceText; Layout.fillWidth: true }
                         }
 
                         RowLayout {
                             width: parent.width; spacing: Theme.spacingS
-                            DankTextField {
+                            DTextField {
                                 id: customDnsInput; Layout.fillWidth: true; placeholderText: "8.8.8.8, 1.1.1.1"; font.pixelSize: Theme.fontSizeSmall
                                 text: (root.providerName === "Custom") ? root.currentDns : ""
                                 onAccepted: if (saveBtnContainer.canSave) root.setDns(text.trim())
@@ -1094,7 +1094,7 @@ PluginComponent {
                                     Behavior on border.color { ColorAnimation { duration: 150 } }
                                 }
 
-                                DankIcon {
+                                DIcon {
                                     id: saveIcon
                                     name: "done"
                                     size: 20
@@ -1110,7 +1110,7 @@ PluginComponent {
                                     }
                                 }
 
-                                DankRipple {
+                                DRipple {
                                     id: saveRipple
                                     rippleColor: Theme.surfaceText
                                     cornerRadius: Theme.cornerRadius
