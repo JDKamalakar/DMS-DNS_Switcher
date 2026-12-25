@@ -7,7 +7,7 @@
 # [DMS-DNS_Switcher](#)
 
 ### Premium DNS Management
-Monitor and switch your system DNS providers – easier than ever on the Dank Material Shell.
+Monitor and switch your system DNS providers – easier than ever on DMS.
 
 [![DMS Compatible](https://img.shields.io/badge/DMS-Compatible-purple.svg?labelColor=27303D)](https://github.com/Dank-Material-Shell)
 [![License](https://img.shields.io/badge/License-DMS-blue.svg?labelColor=27303D&color=0877d2)](https://github.com/DankMaterialShell)
@@ -17,7 +17,7 @@ Monitor and switch your system DNS providers – easier than ever on the Dank Ma
 
 [![DMS Plugin Gallery](https://img.shields.io/badge/DMS-Plugin%20Gallery-06599d?style=flat-square&logo=linux&logoColor=white)](https://danklinux.com/plugins)
 
-*Requires Dank Material Shell (DMS) 1.0 or higher.*
+*Requires DMS 2.0 or higher.*
 
 ## Features
 
@@ -61,7 +61,7 @@ Before reporting a new issue, take a look at the [FAQ](https://github.com/JDKama
 
 ### Credits
 
-Built with ❤️ for the [Dank Material Shell](https://github.com/DankMaterialShell) community.
+Built with ❤️ for the [DMS](https://github.com/DankMaterialShell) community.
 
 <a href="https://github.com/JDKamalakar/DMS-DNS_Switcher/graphs/contributors">
     <img src="https://contrib.rocks/image?repo=JDKamalakar/DMS-DNS_Switcher" alt="DNS Switcher contributors" title="DNS Switcher contributors" width="100"/>
@@ -73,6 +73,6 @@ The developer(s) of this application does not have any affiliation with the DNS 
 
 ### 📜 License
 
-Part of DankMaterialShell. Check the main repository for license information.
+Part of DMS. Check the main repository for license information.
 
 </div>
